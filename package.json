@@ -1,0 +1,25 @@
+{
+  "name": "products-api-clean-architecture",
+  "version": "1.0.0",
+  "description": "API RESTful de productos con arquitectura limpia",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js --watch"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "clean-architecture",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
